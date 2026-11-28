@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T18:10:49.616Z",
+  "generatedAt": "2026-11-28T16:52:57.349Z",
   "window": {
     "previousMonths": 3,
     "upcomingMonths": 3
@@ -176,27 +176,6 @@
       "rankedFighters": [
         "Zach Parker",
         "Umar Dzambekov"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
-    },
-    {
-      "id": "bradley-rea-ezra-taylor-2026-11-07",
-      "fighterA": "Bradley Rea",
-      "fighterB": "Ezra Taylor",
-      "fighterARecord": "23-2-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-07",
-      "division": "Light Heavyweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Light Heavyweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Bradley Rea"
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
@@ -557,6 +536,27 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/welterweight"
+    },
+    {
+      "id": "gradus-kraus-adam-deines-2026-11-28",
+      "fighterA": "Gradus Kraus",
+      "fighterB": "Adam Deines",
+      "fighterARecord": "12-0-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-11-28",
+      "division": "Light Heavyweight",
+      "venue": "Amsterdam, Amsterdam, Holland",
+      "locationImage": "",
+      "title": "Light Heavyweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Gradus Kraus"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
     }
   ]
 }

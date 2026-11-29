@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:52:57.349Z",
+  "generatedAt": "2026-11-29T16:56:20.709Z",
   "window": {
     "previousMonths": 3,
     "upcomingMonths": 3
@@ -93,6 +93,27 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-flyweight"
+    },
+    {
+      "id": "albert-gonzalez-edward-vazquez-2026-10-25",
+      "fighterA": "Albert Gonzalez",
+      "fighterB": "Edward Vazquez",
+      "fighterARecord": "19-0-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-10-25",
+      "division": "Featherweight",
+      "venue": "TKO",
+      "locationImage": "",
+      "title": "Featherweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Albert Gonzalez"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/featherweight"
     },
     {
       "id": "david-picasso-carl-martin-2026-10-31",
@@ -349,27 +370,6 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
     },
     {
-      "id": "diego-pacheco-darius-fulghum-2026-11-14",
-      "fighterA": "Diego Pacheco",
-      "fighterB": "Darius Fulghum",
-      "fighterARecord": "26-1-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-14",
-      "division": "Super Middleweight",
-      "venue": "UD",
-      "locationImage": "",
-      "title": "Super Middleweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Diego Pacheco"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
-    },
-    {
       "id": "kieran-molloy-steve-suppan-2026-11-14",
       "fighterA": "Kieran Molloy",
       "fighterB": "Steve Suppan",
@@ -515,6 +515,48 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-bantamweight"
+    },
+    {
+      "id": "yoshiki-takei-kenshin-oshima-2026-11-26",
+      "fighterA": "Yoshiki Takei",
+      "fighterB": "Kenshin Oshima",
+      "fighterARecord": "12-1-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-11-26",
+      "division": "Featherweight",
+      "venue": "Ebara Wave Arena, OtaKu, Tokyo, Japan",
+      "locationImage": "",
+      "title": "Featherweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Yoshiki Takei"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/featherweight"
+    },
+    {
+      "id": "lazaro-lorenzana-ronald-ellis-2026-11-27",
+      "fighterA": "Lazaro Lorenzana",
+      "fighterB": "Ronald Ellis",
+      "fighterARecord": "22-0-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-11-27",
+      "division": "Super Middleweight",
+      "venue": "Pechanga Resort & Casino, Temecula, California",
+      "locationImage": "",
+      "title": "Super Middleweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Lazaro Lorenzana"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
     },
     {
       "id": "karen-chukhadzhyan-lucas-arganaraz-2026-11-27",

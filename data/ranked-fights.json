@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:56:20.709Z",
+  "generatedAt": "2026-11-30T21:24:57.133Z",
   "window": {
     "previousMonths": 3,
     "upcomingMonths": 3
@@ -51,27 +51,6 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/bantamweight"
-    },
-    {
-      "id": "tristan-kalkreuth-ivan-rosado-2026-10-10",
-      "fighterA": "Tristan Kalkreuth",
-      "fighterB": "Ivan Rosado",
-      "fighterARecord": "18-1-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-10-10",
-      "division": "Cruiserweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Cruiserweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Tristan Kalkreuth"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/cruiserweight"
     },
     {
       "id": "tony-curtis-kerim-agius-2026-10-17",
@@ -370,27 +349,6 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
     },
     {
-      "id": "kieran-molloy-steve-suppan-2026-11-14",
-      "fighterA": "Kieran Molloy",
-      "fighterB": "Steve Suppan",
-      "fighterARecord": "16-1-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-14",
-      "division": "Welterweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Welterweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Kieran Molloy"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/welterweight"
-    },
-    {
       "id": "zelfa-barrett-gavin-gwynne-2026-11-14",
       "fighterA": "Zelfa Barrett",
       "fighterB": "Gavin Gwynne",
@@ -525,23 +483,23 @@
       "fighterAImage": "",
       "fighterBImage": "",
       "date": "2026-11-26",
-      "division": "Featherweight",
-      "venue": "Ebara Wave Arena, OtaKu, Tokyo, Japan",
+      "division": "Super Bantamweight",
+      "venue": "UD",
       "locationImage": "",
-      "title": "Featherweight bout",
+      "title": "Super Bantamweight bout",
       "result": "Result listed by source",
       "rankedMatch": true,
       "rankedFighters": [
         "Yoshiki Takei"
       ],
       "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/featherweight"
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-bantamweight"
     },
     {
       "id": "lazaro-lorenzana-ronald-ellis-2026-11-27",
       "fighterA": "Lazaro Lorenzana",
       "fighterB": "Ronald Ellis",
-      "fighterARecord": "22-0-0",
+      "fighterARecord": "22-0-1",
       "fighterBRecord": "",
       "fighterAImage": "",
       "fighterBImage": "",
@@ -589,7 +547,7 @@
       "fighterBImage": "",
       "date": "2026-11-28",
       "division": "Light Heavyweight",
-      "venue": "Amsterdam, Amsterdam, Holland",
+      "venue": "TKO",
       "locationImage": "",
       "title": "Light Heavyweight bout",
       "result": "Result listed by source",

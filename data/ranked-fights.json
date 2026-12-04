@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:14:15.447Z",
+  "generatedAt": "2026-12-04T16:59:34.327Z",
   "window": {
     "previousMonths": 3,
     "upcomingMonths": 3
@@ -115,27 +115,6 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/cruiserweight"
-    },
-    {
-      "id": "billy-deniz-joe-2026-11-07",
-      "fighterA": "Billy Deniz",
-      "fighterB": "Joe",
-      "fighterARecord": "17-0-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-07",
-      "division": "Light Heavyweight",
-      "venue": "O&#x27;Sullivan",
-      "locationImage": "",
-      "title": "Light Heavyweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Billy Deniz"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
     },
     {
       "id": "zach-parker-umar-dzambekov-2026-11-07",
@@ -328,27 +307,6 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
     },
     {
-      "id": "zelfa-barrett-gavin-gwynne-2026-11-14",
-      "fighterA": "Zelfa Barrett",
-      "fighterB": "Gavin Gwynne",
-      "fighterARecord": "36-3-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-14",
-      "division": "Lightweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Lightweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Zelfa Barrett"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/lightweight"
-    },
-    {
       "id": "tom-welland-jack-dillingham-2026-11-14",
       "fighterA": "Tom Welland",
       "fighterB": "Jack Dillingham",
@@ -536,6 +494,27 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
+    },
+    {
+      "id": "danny-garcia-ruslan-provodnikov-2026-12-04",
+      "fighterA": "Danny Garcia",
+      "fighterB": "Ruslan Provodnikov",
+      "fighterARecord": "38-4-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-04",
+      "division": "Middleweight",
+      "venue": "Watsco Center, Miami, Florida",
+      "locationImage": "",
+      "title": "Middleweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Danny Garcia"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/middleweight"
     }
   ]
 }

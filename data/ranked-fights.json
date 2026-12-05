@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:59:34.327Z",
+  "generatedAt": "2026-12-05T17:12:59.473Z",
   "window": {
     "previousMonths": 3,
     "upcomingMonths": 3
@@ -10,27 +10,6 @@
     "https://www.skysports.com/boxing/news/12183/13491463/boxing-2026-fight-schedule-and-latest-results-tyson-fury-oleksandr-usyk-katie-taylor-and-more"
   ],
   "fights": [
-    {
-      "id": "ryosuke-nishida-sam-goodman-2026-09-27",
-      "fighterA": "Ryosuke Nishida",
-      "fighterB": "Sam Goodman",
-      "fighterARecord": "",
-      "fighterBRecord": "23-1-0",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-09-27",
-      "division": "Super Bantamweight",
-      "venue": "UD",
-      "locationImage": "",
-      "title": "Super Bantamweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Sam Goodman"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-bantamweight"
-    },
     {
       "id": "jordan-orozco-yusniel-abrahante-2026-10-03",
       "fighterA": "Jordan Orozco",
@@ -515,6 +494,70 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/middleweight"
+    },
+    {
+      "id": "marco-romero-cruse-stewart-2026-12-05",
+      "fighterA": "Marco Romero",
+      "fighterB": "Cruse Stewart",
+      "fighterARecord": "16-0-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-05",
+      "division": "Middleweight",
+      "venue": "Desert Diamond Arena, Glendale, Arizona",
+      "locationImage": "",
+      "title": "Middleweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Marco Romero"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/middleweight"
+    },
+    {
+      "id": "vergil-ortiz-jr-keith-thurman-2026-12-05",
+      "fighterA": "Vergil Ortiz Jr.",
+      "fighterB": "Keith Thurman",
+      "fighterARecord": "23-1-0",
+      "fighterBRecord": "31-2-0",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-05",
+      "division": "Middleweight",
+      "venue": "Desert Diamond Arena, Glendale, Arizona",
+      "locationImage": "",
+      "title": "Middleweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Vergil Ortiz Jr",
+        "Keith Thurman"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/middleweight"
+    },
+    {
+      "id": "conah-walker-alexis-rocha-2026-12-05",
+      "fighterA": "Conah Walker",
+      "fighterB": "Alexis Rocha",
+      "fighterARecord": "",
+      "fighterBRecord": "27-2-1",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-05",
+      "division": "Welterweight",
+      "venue": "University of Wolverhampton at The Halls, Wolverhampton, West Midlands, England",
+      "locationImage": "",
+      "title": "Welterweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Alexis Rocha"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/welterweight"
     }
   ]
 }

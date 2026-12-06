@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:12:59.473Z",
+  "generatedAt": "2026-12-06T17:08:14.158Z",
   "window": {
     "previousMonths": 3,
     "upcomingMonths": 3
@@ -74,71 +74,6 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-bantamweight"
     },
     {
-      "id": "chris-billam-smith-cheavon-clarke-2026-11-07",
-      "fighterA": "Chris Billam-Smith",
-      "fighterB": "Cheavon Clarke",
-      "fighterARecord": "22-3-0",
-      "fighterBRecord": "13-2-0",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-07",
-      "division": "Cruiserweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Cruiserweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Chris Billam-Smith",
-        "Cheavon Clarke"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/cruiserweight"
-    },
-    {
-      "id": "zach-parker-umar-dzambekov-2026-11-07",
-      "fighterA": "Zach Parker",
-      "fighterB": "Umar Dzambekov",
-      "fighterARecord": "26-3-0",
-      "fighterBRecord": "15-1-0",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-07",
-      "division": "Light Heavyweight",
-      "venue": "KO",
-      "locationImage": "",
-      "title": "Light Heavyweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Zach Parker",
-        "Umar Dzambekov"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
-    },
-    {
-      "id": "masood-abdullah-adan-palma-2026-11-07",
-      "fighterA": "Masood Abdullah",
-      "fighterB": "Adan Palma",
-      "fighterARecord": "14-1-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-07",
-      "division": "Featherweight",
-      "venue": "UD",
-      "locationImage": "",
-      "title": "Featherweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Masood Abdullah"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/featherweight"
-    },
-    {
       "id": "jack-turner-andres-gregorio-2026-11-07",
       "fighterA": "Jack Turner",
       "fighterB": "Andres Gregorio",
@@ -160,27 +95,6 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-flyweight"
     },
     {
-      "id": "lenar-perez-artur-ziiatdinov-2026-11-12",
-      "fighterA": "Lenar Perez",
-      "fighterB": "Artur Ziiatdinov",
-      "fighterARecord": "17-0-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-12",
-      "division": "Cruiserweight",
-      "venue": "Montreal Casino, Montreal, Quebec, Canada",
-      "locationImage": "",
-      "title": "Cruiserweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Lenar Perez"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/cruiserweight"
-    },
-    {
       "id": "steven-butler-erik-bazinyan-2026-11-12",
       "fighterA": "Steven Butler",
       "fighterB": "Erik Bazinyan",
@@ -200,48 +114,6 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
-    },
-    {
-      "id": "jhon-orobio-hendri-cedeno-2026-11-12",
-      "fighterA": "Jhon Orobio",
-      "fighterB": "Hendri Cedeno",
-      "fighterARecord": "20-0-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-12",
-      "division": "Super Lightweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Super Lightweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Jhon Orobio"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-lightweight"
-    },
-    {
-      "id": "tsendbaatar-erdenebat-muhammadkhuja-yaqubov-2026-11-13",
-      "fighterA": "Tsendbaatar Erdenebat",
-      "fighterB": "Muhammadkhuja Yaqubov",
-      "fighterARecord": "16-0-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-13",
-      "division": "Super Featherweight",
-      "venue": "UD",
-      "locationImage": "",
-      "title": "Super Featherweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Tsendbaatar Erdenebat"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-featherweight"
     },
     {
       "id": "viddal-riley-seydi-coupe-2026-11-14",
@@ -286,27 +158,6 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
     },
     {
-      "id": "tom-welland-jack-dillingham-2026-11-14",
-      "fighterA": "Tom Welland",
-      "fighterB": "Jack Dillingham",
-      "fighterARecord": "12-1-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-14",
-      "division": "Featherweight",
-      "venue": "KO",
-      "locationImage": "",
-      "title": "Featherweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Tom Welland"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/featherweight"
-    },
-    {
       "id": "jason-moloney-jose-andres-teran-2026-11-14",
       "fighterA": "Jason Moloney",
       "fighterB": "Jose Andres Teran",
@@ -326,27 +177,6 @@
       ],
       "sourceName": "Boxing Metrics",
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/bantamweight"
-    },
-    {
-      "id": "amari-jones-deaundre-pettus-2026-11-20",
-      "fighterA": "Amari Jones",
-      "fighterB": "DeAundre Pettus",
-      "fighterARecord": "18-0-0",
-      "fighterBRecord": "",
-      "fighterAImage": "",
-      "fighterBImage": "",
-      "date": "2026-11-20",
-      "division": "Middleweight",
-      "venue": "TKO",
-      "locationImage": "",
-      "title": "Middleweight bout",
-      "result": "Result listed by source",
-      "rankedMatch": true,
-      "rankedFighters": [
-        "Amari Jones"
-      ],
-      "sourceName": "Boxing Metrics",
-      "sourceUrl": "https://www.boxingmetrics.com/weightclass/middleweight"
     },
     {
       "id": "joel-iriarte-darvin-galeano-2026-11-20",
@@ -433,6 +263,27 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-middleweight"
     },
     {
+      "id": "slawa-spomer-eddy-colmenarez-2026-11-27",
+      "fighterA": "Slawa Spomer",
+      "fighterB": "Eddy Colmenarez",
+      "fighterARecord": "22-1-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-11-27",
+      "division": "Super Welterweight",
+      "venue": "UD",
+      "locationImage": "",
+      "title": "Super Welterweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Slawa Spomer"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-welterweight"
+    },
+    {
       "id": "karen-chukhadzhyan-lucas-arganaraz-2026-11-27",
       "fighterA": "Karen Chukhadzhyan",
       "fighterB": "Lucas Arganaraz",
@@ -475,6 +326,27 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/light-heavyweight"
     },
     {
+      "id": "kazuki-nakajima-ryuto-owan-2026-12-03",
+      "fighterA": "Kazuki Nakajima",
+      "fighterB": "Ryuto Owan",
+      "fighterARecord": "19-2-1",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-03",
+      "division": "Featherweight",
+      "venue": "UD",
+      "locationImage": "",
+      "title": "Featherweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Kazuki Nakajima"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/featherweight"
+    },
+    {
       "id": "danny-garcia-ruslan-provodnikov-2026-12-04",
       "fighterA": "Danny Garcia",
       "fighterB": "Ruslan Provodnikov",
@@ -496,6 +368,48 @@
       "sourceUrl": "https://www.boxingmetrics.com/weightclass/middleweight"
     },
     {
+      "id": "jose-zepeda-alberto-machado-2026-12-04",
+      "fighterA": "Jose Zepeda",
+      "fighterB": "Alberto Machado",
+      "fighterARecord": "38-5-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-04",
+      "division": "Super Welterweight",
+      "venue": "Watsco Center, Miami, Florida",
+      "locationImage": "",
+      "title": "Super Welterweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Jose Zepeda"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-welterweight"
+    },
+    {
+      "id": "adam-azim-hassam-valenzuela-2026-12-04",
+      "fighterA": "Adam Azim",
+      "fighterB": "Hassam Valenzuela",
+      "fighterARecord": "15-0-0",
+      "fighterBRecord": "",
+      "fighterAImage": "",
+      "fighterBImage": "",
+      "date": "2026-12-04",
+      "division": "Super Lightweight",
+      "venue": "UD",
+      "locationImage": "",
+      "title": "Super Lightweight bout",
+      "result": "Result listed by source",
+      "rankedMatch": true,
+      "rankedFighters": [
+        "Adam Azim"
+      ],
+      "sourceName": "Boxing Metrics",
+      "sourceUrl": "https://www.boxingmetrics.com/weightclass/super-lightweight"
+    },
+    {
       "id": "marco-romero-cruse-stewart-2026-12-05",
       "fighterA": "Marco Romero",
       "fighterB": "Cruse Stewart",
@@ -505,7 +419,7 @@
       "fighterBImage": "",
       "date": "2026-12-05",
       "division": "Middleweight",
-      "venue": "Desert Diamond Arena, Glendale, Arizona",
+      "venue": "KO",
       "locationImage": "",
       "title": "Middleweight bout",
       "result": "Result listed by source",
@@ -520,7 +434,7 @@
       "id": "vergil-ortiz-jr-keith-thurman-2026-12-05",
       "fighterA": "Vergil Ortiz Jr.",
       "fighterB": "Keith Thurman",
-      "fighterARecord": "23-1-0",
+      "fighterARecord": "24-0-0",
       "fighterBRecord": "31-2-0",
       "fighterAImage": "",
       "fighterBImage": "",
@@ -532,7 +446,7 @@
       "result": "Result listed by source",
       "rankedMatch": true,
       "rankedFighters": [
-        "Vergil Ortiz Jr",
+        "Vergil Ortiz Jr.",
         "Keith Thurman"
       ],
       "sourceName": "Boxing Metrics",
@@ -548,7 +462,7 @@
       "fighterBImage": "",
       "date": "2026-12-05",
       "division": "Welterweight",
-      "venue": "University of Wolverhampton at The Halls, Wolverhampton, West Midlands, England",
+      "venue": "TKO",
       "locationImage": "",
       "title": "Welterweight bout",
       "result": "Result listed by source",
